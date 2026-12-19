@@ -1,0 +1,7 @@
+BasedOnStyle: LLVM
+IndentWidth: 4
+NamespaceIndentation: None
+ColumnLimit: 110
+AllowShortFunctionsOnASingleLine: InlineOnly
+SortIncludes: Never
+PointerAlignment: Left

@@ -1,0 +1,6 @@
+*.png binary
+*.wav binary
+*.genoma -diff
+*.fasta -diff
+*.md5 -text
+Fca126-assembly.txt text eol=lf

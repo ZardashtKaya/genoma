@@ -1,0 +1,6 @@
+/build/
+/Genoma.app/
+.DS_Store
+/Felis catus/Originals/*.gz
+*.part
+*.aria2

@@ -1,0 +1,107 @@
+# Assembly name:  F.catus_Fca126_mat1.0
+# Organism name:  Felis catus (domestic cat)
+# Isolate:  Fca126
+# Sex:  female
+# Taxid:          9685
+# BioSample:      SAMN19729387
+# BioProject:     PRJNA684600
+# Submitter:      Texas A&M University
+# Date:           2021-05-13
+# Assembly type:  haploid (principal pseudohaplotype of diploid)
+# Release type:   major
+# Assembly level: Chromosome
+# Genome representation: full
+# WGS project:    JAFEKA01
+# Assembly method: NextDenovo v. 2.2-beta.0
+# Expected final version: yes
+# Reference guided assembly: GCA_016509815.1
+# Genome coverage: 76.0x
+# Sequencing technology: PacBio Sequel 2
+# RefSeq category: Reference Genome
+# GenBank assembly accession: GCA_018350175.1
+# RefSeq assembly accession: GCF_018350175.1
+# RefSeq assembly and GenBank assemblies identical: no
+# Linked assembly: GCF_018350155.1 (alternate pseudohaplotype of diploid)
+#
+## Assembly-Units:
+## GenBank Unit Accession	RefSeq Unit Accession	Assembly-Unit name
+## GCA_018350185.1	GCF_018350185.1	Primary Assembly
+## 	GCF_000029335.1	non-nuclear
+#
+# Ordered by chromosome/plasmid; the chromosomes/plasmids are followed by
+# unlocalized scaffolds.
+# Unplaced scaffolds are listed at the end.
+# RefSeq is equal or derived from GenBank object.
+#
+# Sequence-Name	Sequence-Role	Assigned-Molecule	Assigned-Molecule-Location/Type	GenBank-Accn	Relationship	RefSeq-Accn	Assembly-Unit	Sequence-Length	UCSC-style-name
+chrA1	assembled-molecule	A1	Chromosome	CM031412.1	=	NC_058368.1	Primary Assembly	239367248	na
+chrA2	assembled-molecule	A2	Chromosome	CM031413.1	=	NC_058369.1	Primary Assembly	169388855	na
+chrA3	assembled-molecule	A3	Chromosome	CM031414.1	=	NC_058370.1	Primary Assembly	140443288	na
+chrB1	assembled-molecule	B1	Chromosome	CM031415.1	=	NC_058371.1	Primary Assembly	205367284	na
+chrB2	assembled-molecule	B2	Chromosome	CM031416.1	=	NC_058372.1	Primary Assembly	151959158	na
+chrB3	assembled-molecule	B3	Chromosome	CM031417.1	=	NC_058373.1	Primary Assembly	148491486	na
+chrB4	assembled-molecule	B4	Chromosome	CM031418.1	=	NC_058374.1	Primary Assembly	142168536	na
+chrC1	assembled-molecule	C1	Chromosome	CM031419.1	=	NC_058375.1	Primary Assembly	221611373	na
+chrC2	assembled-molecule	C2	Chromosome	CM031420.1	=	NC_058376.1	Primary Assembly	158578461	na
+chrD1	assembled-molecule	D1	Chromosome	CM031421.1	=	NC_058377.1	Primary Assembly	115366950	na
+chrD2	assembled-molecule	D2	Chromosome	CM031422.1	=	NC_058378.1	Primary Assembly	88083857	na
+chrD3	assembled-molecule	D3	Chromosome	CM031423.1	=	NC_058379.1	Primary Assembly	94435393	na
+chrD4	assembled-molecule	D4	Chromosome	CM031424.1	=	NC_058380.1	Primary Assembly	95154158	na
+chrE1	assembled-molecule	E1	Chromosome	CM031425.1	=	NC_058381.1	Primary Assembly	61876196	na
+chrE2	assembled-molecule	E2	Chromosome	CM031426.1	=	NC_058382.1	Primary Assembly	61988844	na
+chrE3	assembled-molecule	E3	Chromosome	CM031427.1	=	NC_058383.1	Primary Assembly	41437797	na
+chrF1	assembled-molecule	F1	Chromosome	CM031428.1	=	NC_058384.1	Primary Assembly	69239673	na
+chrF2	assembled-molecule	F2	Chromosome	CM031429.1	=	NC_058385.1	Primary Assembly	83466477	na
+chrX	assembled-molecule	X	Chromosome	CM031411.1	=	NC_058386.1	Primary Assembly	127842892	na
+chrA2_random_Un_scaffold_37	unlocalized-scaffold	A2	Chromosome	JAFEKA010000047.1	=	NW_025408497.1	Primary Assembly	562038	na
+chrA2_random_Un_scaffold_38	unlocalized-scaffold	A2	Chromosome	JAFEKA010000048.1	=	NW_025408498.1	Primary Assembly	441005	na
+chrA2_random_Un_scaffold_43	unlocalized-scaffold	A2	Chromosome	JAFEKA010000053.1	=	NW_025408499.1	Primary Assembly	273146	na
+chrA2_random_Un_scaffold_54	unlocalized-scaffold	A2	Chromosome	JAFEKA010000063.1	=	NW_025408500.1	Primary Assembly	217884	na
+chrA2_random_Un_scaffold_64	unlocalized-scaffold	A2	Chromosome	JAFEKA010000073.1	=	NW_025408501.1	Primary Assembly	157146	na
+chrA2_random_Un_scaffold_66	unlocalized-scaffold	A2	Chromosome	JAFEKA010000075.1	=	NW_025408502.1	Primary Assembly	149549	na
+chrA2_random_Un_scaffold_81	unlocalized-scaffold	A2	Chromosome	JAFEKA010000090.1	=	NW_025408503.1	Primary Assembly	82688	na
+chrB1_random_Un_scaffold_84	unlocalized-scaffold	B1	Chromosome	JAFEKA010000093.1	=	NW_025408504.1	Primary Assembly	68022	na
+chrB2_random_Un_scaffold_44	unlocalized-scaffold	B2	Chromosome	JAFEKA010000054.1	=	NW_025408505.1	Primary Assembly	268195	na
+chrC2_random_Un_scaffold_48	unlocalized-scaffold	C2	Chromosome	JAFEKA010000058.1	=	NW_025408506.1	Primary Assembly	256771	na
+chrC2_random_Un_scaffold_69	unlocalized-scaffold	C2	Chromosome	JAFEKA010000078.1	=	NW_025408507.1	Primary Assembly	130940	na
+chrD2_random_Un_scaffold_45	unlocalized-scaffold	D2	Chromosome	JAFEKA010000055.1	=	NW_025408508.1	Primary Assembly	268167	na
+chrD2_random_Un_scaffold_46	unlocalized-scaffold	D2	Chromosome	JAFEKA010000056.1	=	NW_025408509.1	Primary Assembly	262868	na
+chrD2_random_Un_scaffold_51	unlocalized-scaffold	D2	Chromosome	JAFEKA010000060.1	=	NW_025408510.1	Primary Assembly	226129	na
+chrD2_random_Un_scaffold_79	unlocalized-scaffold	D2	Chromosome	JAFEKA010000088.1	=	NW_025408511.1	Primary Assembly	93953	na
+chrD3_random_Un_scaffold_47	unlocalized-scaffold	D3	Chromosome	JAFEKA010000057.1	=	NW_025408512.1	Primary Assembly	261704	na
+chrD3_random_Un_scaffold_82	unlocalized-scaffold	D3	Chromosome	JAFEKA010000091.1	=	NW_025408513.1	Primary Assembly	78943	na
+chrD3_random_Un_scaffold_83	unlocalized-scaffold	D3	Chromosome	JAFEKA010000092.1	=	NW_025408514.1	Primary Assembly	73535	na
+chrD4_random_Un_scaffold_56	unlocalized-scaffold	D4	Chromosome	JAFEKA010000065.1	=	NW_025408515.1	Primary Assembly	209660	na
+chrD4_random_Un_scaffold_62	unlocalized-scaffold	D4	Chromosome	JAFEKA010000071.1	=	NW_025408516.1	Primary Assembly	165734	na
+chrD4_random_Un_scaffold_65	unlocalized-scaffold	D4	Chromosome	JAFEKA010000074.1	=	NW_025408517.1	Primary Assembly	149777	na
+chrD4_random_Un_scaffold_78	unlocalized-scaffold	D4	Chromosome	JAFEKA010000087.1	=	NW_025408518.1	Primary Assembly	101989	na
+chrD4_random_Un_scaffold_87	unlocalized-scaffold	D4	Chromosome	JAFEKA010000096.1	=	NW_025408519.1	Primary Assembly	65567	na
+chrE1_random_Un_scaffold_88	unlocalized-scaffold	E1	Chromosome	JAFEKA010000097.1	=	NW_025408520.1	Primary Assembly	63635	na
+chrE2_random_Un_scaffold_55	unlocalized-scaffold	E2	Chromosome	JAFEKA010000064.1	=	NW_025408521.1	Primary Assembly	211826	na
+chrF1_random_Un_scaffold_34	unlocalized-scaffold	F1	Chromosome	JAFEKA010000044.1	=	NW_025408522.1	Primary Assembly	878468	na
+chrF1_random_Un_scaffold_76	unlocalized-scaffold	F1	Chromosome	JAFEKA010000085.1	=	NW_025408523.1	Primary Assembly	104029	na
+chrF1_random_Un_scaffold_77	unlocalized-scaffold	F1	Chromosome	JAFEKA010000086.1	=	NW_025408524.1	Primary Assembly	103159	na
+chrX_random_Un_scaffold_29-1	unlocalized-scaffold	X	Chromosome	JAFEKA010000039.1	=	NW_025408525.1	Primary Assembly	89503	na
+chrX_random_Un_scaffold_68	unlocalized-scaffold	X	Chromosome	JAFEKA010000077.1	=	NW_025408526.1	Primary Assembly	135441	na
+chrX_random_Un_scaffold_70	unlocalized-scaffold	X	Chromosome	JAFEKA010000079.1	=	NW_025408527.1	Primary Assembly	130016	na
+chrX_random_Un_scaffold_71	unlocalized-scaffold	X	Chromosome	JAFEKA010000080.1	=	NW_025408528.1	Primary Assembly	127807	na
+chrX_random_Un_scaffold_72	unlocalized-scaffold	X	Chromosome	JAFEKA010000081.1	=	NW_025408529.1	Primary Assembly	123358	na
+chrX_random_Un_scaffold_80	unlocalized-scaffold	X	Chromosome	JAFEKA010000089.1	=	NW_025408530.1	Primary Assembly	87038	na
+chrX_random_Un_scaffold_85	unlocalized-scaffold	X	Chromosome	JAFEKA010000094.1	=	NW_025408531.1	Primary Assembly	67605	na
+chrX_random_Un_scaffold_89	unlocalized-scaffold	X	Chromosome	JAFEKA010000098.1	=	NW_025408532.1	Primary Assembly	60149	na
+chrX_random_Un_scaffold_90	unlocalized-scaffold	X	Chromosome	JAFEKA010000099.1	=	NW_025408533.1	Primary Assembly	59649	na
+chrX_random_Un_scaffold_91	unlocalized-scaffold	X	Chromosome	JAFEKA010000100.1	=	NW_025408534.1	Primary Assembly	51392	na
+chrX_random_Un_scaffold_92	unlocalized-scaffold	X	Chromosome	JAFEKA010000101.1	=	NW_025408535.1	Primary Assembly	46964	na
+Un_scaffold_39	unplaced-scaffold	na	na	JAFEKA010000049.1	=	NW_025408536.1	Primary Assembly	395483	na
+Un_scaffold_42	unplaced-scaffold	na	na	JAFEKA010000052.1	=	NW_025408537.1	Primary Assembly	354533	na
+Un_scaffold_50	unplaced-scaffold	na	na	JAFEKA010000059.1	=	NW_025408538.1	Primary Assembly	240859	na
+Un_scaffold_52	unplaced-scaffold	na	na	JAFEKA010000061.1	=	NW_025408539.1	Primary Assembly	221074	na
+Un_scaffold_53	unplaced-scaffold	na	na	JAFEKA010000062.1	=	NW_025408540.1	Primary Assembly	218136	na
+Un_scaffold_57	unplaced-scaffold	na	na	JAFEKA010000066.1	=	NW_025408541.1	Primary Assembly	202342	na
+Un_scaffold_58	unplaced-scaffold	na	na	JAFEKA010000067.1	=	NW_025408542.1	Primary Assembly	202034	na
+Un_scaffold_60	unplaced-scaffold	na	na	JAFEKA010000069.1	=	NW_025408543.1	Primary Assembly	173471	na
+Un_scaffold_61	unplaced-scaffold	na	na	JAFEKA010000070.1	=	NW_025408544.1	Primary Assembly	166090	na
+Un_scaffold_67	unplaced-scaffold	na	na	JAFEKA010000076.1	=	NW_025408545.1	Primary Assembly	143940	na
+Un_scaffold_73	unplaced-scaffold	na	na	JAFEKA010000082.1	=	NW_025408546.1	Primary Assembly	119668	na
+Un_scaffold_74	unplaced-scaffold	na	na	JAFEKA010000083.1	=	NW_025408547.1	Primary Assembly	119024	na
+MT	assembled-molecule	MT	Mitochondrion	na	<>	NC_001700.1	non-nuclear	17009	chrM
